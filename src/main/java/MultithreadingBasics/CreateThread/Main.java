@@ -14,7 +14,7 @@ public class Main {
         interruptThread();
     }
 
-    public static void defautThreadExecute() {
+    public static void defaultThreadExecute() {
         Thread thread = new myThread();
         thread.setName("myThread");
         thread.start();
